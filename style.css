@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: figtree;
+}
+body{
+    height: 100vh;
+    background-color: yellow;
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+}
+.blog-container{
+    margin-top: 40px;
+    width: 384px;
+    height: 532px;
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: white;
+    padding: 24px;
+    box-shadow: 8px 8px rgb(0,0,0);
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 24px;
+}
+.category{
+    padding: 8px 12px;
+    width: 95px;
+    background-color: #F4D04e;
+    color: #030712;
+    border-radius: 4px;
+    border: 1.2px solid black;
+    font-weight: 700;
+}
+.publish-date{
+    color: #030712;
+}
+.title{
+    font-size: 24px;
+    line-height: 150%;
+}
+.description{
+    font-size: 16px;
+    color: #6b6b6b;
+    line-height: 150%;
+}
+.author{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 24px;
+}
+.author h2{
+    font-size: 14px;
+    color: #030712;
+}
