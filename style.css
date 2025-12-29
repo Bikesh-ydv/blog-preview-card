@@ -6,7 +6,7 @@
 }
 body{
     height: 100vh;
-    background-color: yellow;
+    background-color: #F4D04e;
     display: flex;
     /* align-items: center; */
     justify-content: center;
